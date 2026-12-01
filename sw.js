@@ -1,5 +1,5 @@
 // 앱 파일을 한 번 불러오면 이후에는 오프라인에서도 실행되게 하는 간단한 서비스 워커
-const CACHE = 'jeju-blue-night-v4';
+const CACHE = 'jeju-blue-night-v5';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
